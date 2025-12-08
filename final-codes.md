@@ -1,9 +1,9 @@
-## Script 1: Extract IOCs from HTML
+## 1.
 ```bash
 curl -s http://10.0.17.47/IOC.html | grep -oP '(?<=<td>)(etc/passwd|cmd=|/bin/bash|/bin/sh|1=1#|1=1--)(?=</td>)' > ioc.txt
 ```
 
-## Script 2: Generate HTML Report
+## 2.
 ```bash
 #!/bin/bash
 
@@ -27,7 +27,7 @@ curl -s http://10.0.17.47/IOC.html | grep -oP '(?<=<td>)(etc/passwd|cmd=|/bin/ba
 } > /var/www/html/report.html
 ```
 
-## Script 3: Search Logs for IOCs
+## 3.
 ```bash
 #!/bin/bash
 
