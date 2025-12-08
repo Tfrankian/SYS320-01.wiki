@@ -19,15 +19,15 @@ done < "$IOC_FILE" > report.txt
     #echo "<h1>Access logs with IOC indicators:</h1>"
     #echo "<table border='1'>"
     
-    while read line; do
-        echo "<tr>"
-        for field in $line; do
-            echo "<td>$field</td>"
-        done
-        echo "</tr>"
-    done < report.txt
+    #while read line; do
+        #echo "<tr>"
+        #for field in $line; do
+            #echo "<td>$field</td>"
+        #done
+        #echo "</tr>"
+    #done < report.txt
     
-    echo "</table>"
-    echo "</body>"
-    echo "</html>"
-} > /var/www/html/report.html
+    #echo "</table>"
+    #echo "</body>"
+    #echo "</html>"
+#} > /var/www/html/report.html
