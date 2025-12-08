@@ -1,14 +1,16 @@
-1. curl -s http://10.0.17.47/IOC.html | grep -oP '(?<=<td>)(etc/passwd|cmd=|/bin/bash|/bin/sh|1=1#|1=1--
+1. #!/bin/bash
+
+#curl -s http://10.0.17.47/IOC.html | grep -oP '(?<=<td>)(etc/passwd|cmd=|/bin/bash|/bin/sh|1=1#|1=1--
 
 
 2. #!/bin/bash
 
-LOG_FILE=$1
-IOC_FILE=$2
+#LOG_FILE=$1
+#IOC_FILE=$2
 
-while read ioc; do
-    grep "$ioc" "$LOG_FILE" | awk '{print $1, $4, $5, $7}' | sed 's/\[//g' | sed 's/\]//g'
-done < "$IOC_FILE" > report.txt
+#while read ioc; do
+    #grep "$ioc" "$LOG_FILE" | awk '{print $1, $4, $5, $7}' | sed 's/\[//g' | sed 's/\]//g'
+#done < "$IOC_FILE" > report.txt
 
 
 3. #!/bin/bash
