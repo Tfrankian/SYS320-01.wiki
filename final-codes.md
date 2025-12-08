@@ -14,10 +14,10 @@ done < "$IOC_FILE" > report.txt
 3. #!/bin/bash
 
 {
-    echo "<html>"
-    echo "<body>"
-    echo "<h1>Access logs with IOC indicators:</h1>"
-    echo "<table border='1'>"
+    #echo "<html>"
+    #echo "<body>"
+    #echo "<h1>Access logs with IOC indicators:</h1>"
+    #echo "<table border='1'>"
     
     while read line; do
         echo "<tr>"
