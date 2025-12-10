@@ -26,7 +26,7 @@ exec
 eval
 ____
 apachelogmenu-1.bash -
-
+```bash
 #! /bin/bash
 
 logFile="/var/log/apache2/access.log.1"
@@ -151,3 +151,5 @@ do
 	
 	echo ""
 done
+
+```bash
